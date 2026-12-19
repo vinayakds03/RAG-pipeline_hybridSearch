@@ -70,6 +70,3 @@ The test suite runs completely offline using deterministic fakes with real local
 uv run pytest -v
 ```
 
-## License
-
-Add your preferred license here.
